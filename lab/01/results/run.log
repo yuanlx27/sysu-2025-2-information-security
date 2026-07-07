@@ -1,0 +1,43 @@
+LiRA membership inference simulation
+seed=20260707 samples=5000 default_shadow_models=64
+
+scenario=default shadows=64 gap=0.9500 noise=0.4200
+  baseline: AUC=0.7497 BA=0.6853 TPR@0.1%FPR=0.0174
+  LiRA:     AUC=0.9427 BA=0.8703 TPR@0.1%FPR=0.0947
+  smooth:   AUC=0.9449 BA=0.8706 TPR@0.1%FPR=0.1406
+
+scenario=low-overfit shadows=64 gap=0.5500 noise=0.4400
+  baseline: AUC=0.6636 BA=0.6233 TPR@0.1%FPR=0.0036
+  LiRA:     AUC=0.8065 BA=0.7415 TPR@0.1%FPR=0.0134
+  smooth:   AUC=0.8127 BA=0.7389 TPR@0.1%FPR=0.0446
+
+scenario=medium-overfit shadows=64 gap=0.8500 noise=0.4200
+  baseline: AUC=0.7278 BA=0.6702 TPR@0.1%FPR=0.0077
+  LiRA:     AUC=0.9139 BA=0.8341 TPR@0.1%FPR=0.1045
+  smooth:   AUC=0.9176 BA=0.8378 TPR@0.1%FPR=0.1357
+
+scenario=high-overfit shadows=64 gap=1.1500 noise=0.4000
+  baseline: AUC=0.7916 BA=0.7208 TPR@0.1%FPR=0.0340
+  LiRA:     AUC=0.9709 BA=0.9168 TPR@0.1%FPR=0.0924
+  smooth:   AUC=0.9736 BA=0.9178 TPR@0.1%FPR=0.2561
+
+scenario=shadow-8 shadows=8 gap=0.9500 noise=0.4200
+  baseline: AUC=0.7534 BA=0.6896 TPR@0.1%FPR=0.0271
+  LiRA:     AUC=0.9227 BA=0.8632 TPR@0.1%FPR=0.0669
+  smooth:   AUC=0.9376 BA=0.8686 TPR@0.1%FPR=0.1770
+
+scenario=shadow-16 shadows=16 gap=0.9500 noise=0.4200
+  baseline: AUC=0.7567 BA=0.6885 TPR@0.1%FPR=0.0239
+  LiRA:     AUC=0.9352 BA=0.8650 TPR@0.1%FPR=0.0729
+  smooth:   AUC=0.9415 BA=0.8666 TPR@0.1%FPR=0.1829
+
+scenario=shadow-32 shadows=32 gap=0.9500 noise=0.4200
+  baseline: AUC=0.7539 BA=0.6884 TPR@0.1%FPR=0.0235
+  LiRA:     AUC=0.9391 BA=0.8734 TPR@0.1%FPR=0.0320
+  smooth:   AUC=0.9422 BA=0.8758 TPR@0.1%FPR=0.0588
+
+scenario=shadow-64 shadows=64 gap=0.9500 noise=0.4200
+  baseline: AUC=0.7541 BA=0.6954 TPR@0.1%FPR=0.0205
+  LiRA:     AUC=0.9421 BA=0.8731 TPR@0.1%FPR=0.1771
+  smooth:   AUC=0.9440 BA=0.8776 TPR@0.1%FPR=0.1661
+
